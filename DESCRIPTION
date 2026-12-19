@@ -1,8 +1,8 @@
 Package: permimp
 Type: Package
 Title: Conditional Permutation Importance
-Version: 1.1.0.9000
-Date: 2025-03-26
+Version: 1.2-1
+Date: 2026-12-19
 Authors@R: c(person(given = "Dries", family = "Debeer", role = c("aut", "cre"), email = "debeer.dries@gmail.com"),
 			 person(given = "Torsten", family = "Hothorn", role = "aut"),
 			 person(given = "Carolin", family = "Strobl", role = "aut"))
@@ -36,4 +36,5 @@ Suggests: knitr,
           testthat
 License: GPL-2 | GPL-3
 VignetteBuilder: knitr
-URL: https://ddebeer.github.io/permimp/
+URL: https://ddebeer.github.io/permimp/, https://github.com/ddebeer/permimp
+BugReports: https://github.com/ddebeer/permimp/issues
