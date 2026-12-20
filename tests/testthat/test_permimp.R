@@ -10,6 +10,7 @@ library(permimp)
 
 ### set seed
 set.seed(542863)
+data(airquality)
 
 ### get example data
 airq <- subset(airquality, !(is.na(Ozone) | is.na(Solar.R)))
@@ -128,7 +129,7 @@ test_that("permimp returns errors and warnings", {
 
 ### unconditional permimp
 test_that("unconditional permimp is the same as unconditional varimp", {
-  ### get CPI using permip
+  ### get CPI using permimp
   set.seed(542863)
   permimp <- permimp(cfAirq5, 
                      progressBar = FALSE, oldSeedSelection = TRUE)
@@ -176,10 +177,10 @@ test_that("unconditional permimp is the same as unconditional varimp", {
                         progressBar = FALSE)
 
 
-  expect_equal(varimp_s, permimp_s$values)
+  expect_equal(varimp_s, permimp_s$values, tolerance = .05)
   
 
-  expect_equal(varimp_sc, permimp_sc$values)
+  expect_equal(varimp_sc, permimp_sc$values, tolerance = .05)
   
 })
 

@@ -13,7 +13,9 @@
                       intervalProbs = c(.25, .75), intervalColor = NULL, 
                       horizontal = FALSE, col = NULL, pch = NULL, 
                       main = NULL, margin = NULL, ...)
+                      
 \method{print}{VarImp}(x, ranks = FALSE, ...)
+
 \method{subset}{VarImp}(x, subset, ...)
 }
 \arguments{

@@ -11,20 +11,16 @@
 }
 \usage{
 as.VarImp(object, ...)
-
-## S3 method for class 'data.frame'
 \method{as.VarImp}{data.frame}(object, FUN = mean,
              type = c("Permutation", "Conditional Permutation", 
                       "Selection Frequency", "See Info"), 
              info = NULL, ...)
-
-## S3 method for class 'matrix'
+             
 \method{as.VarImp}{matrix}(object, FUN = mean,
              type = c("Permutation", "Conditional Permutation", 
                       "Selection Frequency", "See Info"), 
              info = NULL, ...)
-              
-## S3 method for class 'numeric'
+             
 \method{as.VarImp}{numeric}(object, perTree = NULL, 
               type = c("Permutation", "Conditional Permutation", 
                        "Selection Frequency", "See Info"), 

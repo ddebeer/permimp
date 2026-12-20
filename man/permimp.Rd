@@ -96,7 +96,7 @@ permimp(object, ...)
   but the partial/conditional variable importance has a different, more efficient
   implementation. Compared to the original \code{\link[party:varimp]{varimp}} in \pkg{party}, 
   \code{permimp} applies a different strategy to select the predictors to condition 
-  on (ADD REFERENCE TO PAPER). 
+  on (see Debeer and Strobl, 2020). 
   
   With \code{asParty = TRUE}, permimp returns exactly the same values as 
   \code{\link[party:varimp]{varimp}} in \pkg{party}, but the computation is done more efficiently.
@@ -153,16 +153,16 @@ permimp(object, ...)
     Silke Janitza, Carolin Strobl and Anne-Laure Boulesteix (2013). An AUC-based
     Permutation Variable Importance Measure for Random Forests. 
     BMC Bioinformatics.2013, \bold{14} 119.
-    \url{https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-119}
+    \url{https://link.springer.com/article/10.1186/1471-2105-14-119}
 
     Carolin Strobl, Anne-Laure Boulesteix, Thomas Kneib, Thomas Augustin, and 
     Achim Zeileis (2008). Conditional Variable Importance for Random Forests. 
     \emph{BMC Bioinformatics}, \bold{9}, 307. 
-    \url{https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-307}
+    \url{https://link.springer.com/article/10.1186/1471-2105-9-307}
     
     Debeer Dries and Carolin Strobl (2020). Conditional Permutation Importance 
     Revisited. \emph{BMC Bioinformatics}, \bold{21}, 307. 
-    \url{https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-020-03622-2}
+    \url{https://link.springer.com/article/10.1186/s12859-020-03622-2}
 }
 \seealso{\code{\link[party:varimp]{varimp}}, \code{\link{VarImp}}
 }

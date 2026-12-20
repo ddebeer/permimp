@@ -7,7 +7,7 @@
     Method for giving the reversed rankings of the numerical values of a vector or VarImp object.
 }
 \usage{ 
-   ranks(x, note = TRUE, ...)
+ranks(x, note = TRUE, ...)
 \method{ranks}{default}(x, note = TRUE, ...)
 \method{ranks}{VarImp}(x, note = TRUE, ...)
 }

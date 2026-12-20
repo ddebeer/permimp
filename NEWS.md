@@ -1,5 +1,11 @@
 # permimp (development version)
 
+
+# permimp 1.2-1
+
+* reduced tolerance in tests with survival forests (which are still experimental)
+
+
 # permimp 1.2-0
 
 * implemented parallel processing using the pbapply-package

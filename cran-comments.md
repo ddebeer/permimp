@@ -3,13 +3,9 @@
 
 ## Submission
 
-This is a new version which includes:
+This is a update after failing checks CRAN. 
 
-* The option of using parallel processing (implemented via the pbapply package).
-* A new way of setting random seeds per tree to make the results reproducible 
-    also when parallel processing is used.
-* continuous integration via github actions
-* a package website made using pkgdown
+The issue was related to computations with survival forests in one of the tests. The tolerance for the equality of results was increased. 
 
 
 
