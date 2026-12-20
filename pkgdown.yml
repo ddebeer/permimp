@@ -1,9 +1,9 @@
-pandoc: 3.1.11
-pkgdown: 2.1.1
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   permimp-package: permimp-package.html
-last_built: 2025-03-28T11:37Z
+last_built: 2026-12-20T10:19Z
 urls:
   reference: https://ddebeer.github.io/permimp/reference
   article: https://ddebeer.github.io/permimp/articles
