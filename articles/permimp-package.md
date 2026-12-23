@@ -91,10 +91,10 @@ conditional permutation importance.
 
 system.time(CPI_permimp <- permimp(cfAirq50, conditional = TRUE, progressBar = FALSE))
 #>    user  system elapsed 
-#>   0.085   0.013   0.097
+#>   0.164   0.015   0.178
 system.time(CPI_varimp <- varimp(cfAirq50, conditional = TRUE))
 #>    user  system elapsed 
-#>   0.675   0.003   0.679
+#>   1.251   0.010   1.261
 CPI_permimp
 #>    Solar.R       Wind       Temp      Month        Day 
 #>  83.736656 209.786231 422.671385   1.820496  -7.668462
@@ -170,11 +170,11 @@ random seeds should be exactly the same.
 set.seed(542863)
 system.time(CPI_asParty <- permimp(cfAirq50, conditional = TRUE, asParty = TRUE, progressBar = FALSE))
 #>    user  system elapsed 
-#>   0.135   0.000   0.135
+#>   0.246   0.000   0.246
 set.seed(542863)
 system.time(CPI_varimp <- varimp(cfAirq50, conditional = TRUE))
 #>    user  system elapsed 
-#>   0.683   0.000   0.683
+#>   1.222   0.000   1.221
 CPI_asParty
 #>    Solar.R       Wind       Temp      Month        Day 
 #>  36.364271 136.732886 200.620728   3.179600   1.360632
